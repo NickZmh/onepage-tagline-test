@@ -1,0 +1,11 @@
+@import 'tailwindcss';
+
+/* @tailwind utilities; */
+
+:root {
+  color-scheme: dark;
+}
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+}
