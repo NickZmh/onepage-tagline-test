@@ -4,20 +4,6 @@ Simple interactive tagline editor built with React, TypeScript and MobX.
 
 ## Installation
 
-Clone the repository:
-
-```
-git clone https://github.com/your-username/your-repo.git
-```
-
-Go to the project folder:
-
-```
-cd your-repo
-```
-
-Install dependencies:
-
 ```
 npm install
 ```
